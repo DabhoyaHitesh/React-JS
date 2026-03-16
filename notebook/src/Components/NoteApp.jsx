@@ -6,7 +6,7 @@ const NoteApp = () => {
   const [Tasks, setTasks] = useState([]);
 
   function Submitform() {
-    console.log("Task Creaated:", {"Title": Heading, "Topics": Notes});
+    
 
     let card = [...Tasks];
     card.push({"Title": Heading, "Topics": Notes});
@@ -17,7 +17,7 @@ const NoteApp = () => {
     setNotes("");
   };
 
-  console.log(Tasks)
+ 
 
   return (
     <>
