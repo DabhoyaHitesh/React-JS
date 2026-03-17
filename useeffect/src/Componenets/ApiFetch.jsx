@@ -52,7 +52,7 @@ const ApiFetch = () => {
 
                 <div className="w-full min-h-1/2  border-2  my-5 border-red-600 p-4 rounded-md flex  flex-col justify-center  items-center gap-y-4 ">
                     <h1 className="text-center text-3xl font-semibold">
-                        Method 1: Fetch ,then, then, catch
+                        Method 1: F etch ,then, then, catch
                     </h1>
 
                     <div className="bg-black text-white p-3 rounded-md w-full h-96 flex flex-wrap items-center justify-center gap-4 overflow-auto ">
